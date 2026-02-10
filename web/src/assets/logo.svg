@@ -1,0 +1,15 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Geal AI Logo - Sun/Starburst mark -->
+  <g transform="translate(16, 16)">
+    <!-- Center circle -->
+    <circle cx="0" cy="0" r="6" fill="#F5B041"/>
+
+    <!-- 6 rays -->
+    <line x1="8" y1="6.3" x2="12" y2="9.5" stroke="#F5B041" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-8" y1="6.3" x2="-12" y2="9.5" stroke="#F5B041" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-10" y1="-2.2" x2="-15" y2="-3.4" stroke="#F5B041" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-4.4" y1="-9.2" x2="-6.7" y2="-13.8" stroke="#F5B041" stroke-width="3" stroke-linecap="round"/>
+    <line x1="4.4" y1="-9.2" x2="6.7" y2="-13.8" stroke="#F5B041" stroke-width="3" stroke-linecap="round"/>
+    <line x1="10" y1="-2.2" x2="15" y2="-3.4" stroke="#F5B041" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+services:
+  knowledge-admin:
+    build: .
+    image: ghcr.io/geal-ai/knowledge-admin:latest
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}
+      - GOOGLE_CLIENT_SECRET=${GOOGLE_CLIENT_SECRET}
+      - GOOGLE_REDIRECT_URL=http://localhost:8080/auth/google/callback
+      - SESSION_SECRET=${SESSION_SECRET:-change-me-in-development}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - LLM_PROVIDER=${LLM_PROVIDER:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-}
+      - OLLAMA_MODEL=${OLLAMA_MODEL:-}
+      - TAVILY_API_KEY=${TAVILY_API_KEY:-}
+      - GPT_RESEARCHER_URL=${GPT_RESEARCHER_URL:-}
+    volumes:
+      - knowledge-data:/data
+    restart: unless-stopped
+
+volumes:
+  knowledge-data:
